@@ -4,7 +4,8 @@
 
 ------
 
-[**Official WCM SCU Wiki page**](https://wcmscu.atlassian.net/wiki/spaces/WIKI/pages) - check for answers here first
+<a href="https://wcmscu.atlassian.net/wiki/spaces/WIKI/pages" target="_blank"><b>Official WCM SCU Wiki page</b></a>
+check for answers here first
 
 [**Using Conda Environments**](wiki/Conda-package-manager)
 
