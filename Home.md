@@ -1,3 +1,5 @@
+# Nixon Lab WCM SCU Tutorial
+
 ###### A collection of notes and tips for Nixon Lab users of WCM SCU resources
 
 ------
