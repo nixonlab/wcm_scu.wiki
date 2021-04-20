@@ -9,9 +9,9 @@ check for answers here first
 
 [**Using Conda Environments**](wiki/Conda-package-manager)
 
-[**Jupyter notebooks**](wiki/jupyter)
+## Things to try:
 
++ Set up your R user libraries using [**Rprofile**](wiki/Rprofile)
++ Run a JupyterLab instance remotely [**Jupyter**](wiki/Jupyter-on-SCU)
 
-
-Set up your R user libraries using [**Rprofile**](wiki/Rprofile)
 
