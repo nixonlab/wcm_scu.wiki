@@ -13,3 +13,5 @@ check for answers here first
 
 
 
+Set up your R user libraries using [**Rprofile**](wiki/Rprofile)
+
