@@ -87,7 +87,7 @@ How to understand the permissions section
 
 These are the proper permissions for all the files involved with ssh keys
 
-- Your computer
+- Your computer (host)
     - `.ssh` directory 700 (drwx------)
     - `config` file 644 (-rw-r--r--)
     - public key (`.pub` file) 644 (-rw-r--r--)
@@ -95,6 +95,7 @@ These are the proper permissions for all the files involved with ssh keys
 - The server
     - authorized_keys file on the server 600 (-rw-------)
 
+(In this case, the server is GitHub so you don't really set those permissions, but think about if you were trying to add SSH keys from your computer to a work server)
 
 ***
 
