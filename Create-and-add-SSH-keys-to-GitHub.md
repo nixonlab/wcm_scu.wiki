@@ -78,23 +78,22 @@ chmod 644 config
 
 How to read the output of the `ls` command:
 
+<img src="https://github.com/nixonlab/wcm_scu/blob/main/wiki_images/ls_-l.png" width="670" height="300">
 
-[IMAGE]
 
-How to understand the permissions section:
+How to understand the Mode section:
 
-<img src="https://github.com/nixonlab/wcm_scu/blob/main/wiki_images/file-permissions.jpg" width="650" height="190">  
-     
+<img src="https://github.com/nixonlab/wcm_scu/blob/main/wiki_images/file-permissions.jpg" width="650" height="190">
+
 
 These are the proper permissions for all the files involved with ssh keys:
-
 - Your computer (host)
     - `.ssh` directory 700 (drwx------)
     - `config` file 644 (-rw-r--r--)
     - public key (`.pub` file) 644 (-rw-r--r--)
     - private key (e.g. `id_rsa`) on the client host 600 (-rw-------)
 - The server
-    - authorized_keys file on the server 600 (-rw-------)
+    - `authorized_keys` file on the server 600 (-rw-------)
 
 (In this case, the server is GitHub so you don't really set those permissions, but think about if you were trying to add SSH keys from your computer to a work server)
 
