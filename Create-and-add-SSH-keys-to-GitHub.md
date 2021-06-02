@@ -76,16 +76,17 @@ chmod 644 config
 
 ### About permissions ###
 
-How to read the output of the `ls` command
+How to read the output of the `ls` command:
+
 
 [IMAGE]
 
-How to understand the permissions section
+How to understand the permissions section:
 
-[IMAGE]
+<img src="https://github.com/nixonlab/wcm_scu/blob/main/wiki_images/file-permissions.jpg" width="650" height="190">  
+     
 
-
-These are the proper permissions for all the files involved with ssh keys
+These are the proper permissions for all the files involved with ssh keys:
 
 - Your computer (host)
     - `.ssh` directory 700 (drwx------)
