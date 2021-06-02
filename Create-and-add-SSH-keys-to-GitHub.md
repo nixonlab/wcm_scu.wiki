@@ -1,5 +1,3 @@
-# Create and add SSH keys to GitHub #
-
 [About SSH](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/about-ssh):
 "_Using the SSH protocol, you can connect and authenticate to remote servers and services. With SSH keys, you can connect to GitHub without supplying your username and personal access token at each visit._"
 
