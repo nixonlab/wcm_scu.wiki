@@ -35,7 +35,7 @@ Conda packages are separated into different repositories. For example, many of t
 
 ```bash
 wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.9.2-Linux-x86_64.sh
-echo 'b4e46fcc8029e2cfa731b788f25b1d36  Miniconda3-py39_4.9.2-Linux-x86_64.sh' | md5sum -c -
+echo 'b4e46fcc8029e2cfa731b788f25b1d36  Miniconda3-py39_4.9.2-Linux-x86_64.sh' | md5sum -c 
 bash Miniconda3-py39_4.9.2-Linux-x86_64.sh
 ```
 
