@@ -21,7 +21,7 @@ With conda, we can create multiple virtual environments for different tasks.
 
 ### Anaconda or miniconda?
 
-When setting up conda, one can choose to install Anaconda or Miniconda. Anaconda comes with default installation of over 1500 commonly used data science projects; this can take [over 3GB of space](https://conda.io/projects/conda/en/latest/user-guide/install/download.html#cryptographic-hash-verification), and is not usually recommended for using on your personal laptop. Miniconda comes with only the basics, and requires additional setup. Miniconda can do everything that Anaconda can do, and the primary consideration when choosing between the two is space. 
+When setting up conda, one can choose to install Anaconda or Miniconda. Anaconda comes with the default installation of commonly used data science packages; this can take [over 3GB of space](https://conda.io/projects/conda/en/latest/user-guide/install/download.html#cryptographic-hash-verification), and is not usually recommended for using on your personal laptop. Miniconda comes with only the basics, and requires additional setup. Miniconda can do everything that Anaconda can do, and the primary consideration when choosing between the two is space. 
 
 For many bioinformatics projects, we typically use Miniconda or Anaconda to create very specific environments tailored to the experimental setup. 
 
