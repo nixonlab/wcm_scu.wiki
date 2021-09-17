@@ -8,7 +8,8 @@
 check for answers here first
 
 [**Using Conda Environments**](wiki/Conda-package-manager)
-[** SCU Servers: Logging in and Initial Setup**](wiki/SCU-Servers:-Logging-in-and-Initial-Setup)
+
+[**SCU Servers: Logging in and Initial Setup**](wiki/SCU-Servers:-Logging-in-and-Initial-Setup)
 
 ## Things to try:
 
