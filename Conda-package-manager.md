@@ -21,7 +21,7 @@ With conda, we can create multiple virtual environments for different tasks.
 
 ### Anaconda or miniconda?
 
-When setting up conda, one can choose to install Anaconda or Miniconda. Anaconda comes with default installation of over 150 commonly used data science projects; this can take over 3 GB of space, and is not usually recommended for using on your personal laptop. Miniconda comes with only the basics, and requires additional setup. Miniconda can do everything that Anaconda can do, and the primary consideration when choosing between the two is space. 
+When setting up conda, one can choose to install Anaconda or Miniconda. Anaconda comes with default installation of over 1500 commonly used data science projects; this can take [over 3GB of space](https://conda.io/projects/conda/en/latest/user-guide/install/download.html#cryptographic-hash-verification), and is not usually recommended for using on your personal laptop. Miniconda comes with only the basics, and requires additional setup. Miniconda can do everything that Anaconda can do, and the primary consideration when choosing between the two is space. 
 
 For many bioinformatics projects, we typically use Miniconda or Anaconda to create very specific environments tailored to the experimental setup. 
 
@@ -29,7 +29,7 @@ For many bioinformatics projects, we typically use Miniconda or Anaconda to crea
 
 ### Bioconda
 
-Conda packages are separated into different repositories. For example, many of the commonly used packages can be installed from the default channel. Bioconda is a conda channel that is specific to bioinformatics software.  
+Conda packages are separated into different repositories. For example, many of the commonly used packages can be installed from the `default` channel. `bioconda` is a [conda channel](https://bioconda.github.io) that is specific to bioinformatics software.  
 
 ## Initial setup
 
@@ -56,6 +56,8 @@ conda env list
 
 #### Create a conda environment for Telescope + download telescope
 
+The Git repository for Telescope can be found [here](https://github.com/mlbendall/telescope).
+
 ```bash
 conda create -n telescope_env
 ```
@@ -75,6 +77,11 @@ conda install -c bioconda telescope
 
 ```bash
 telescope -h # look at the help menu and commands
+telescope assign -h # look at specific help menu for telescope assign
 eval $(telescope test) # run test
 
 ```
+
+### Helpful Resources
+* [Instructions for installing Miniconda](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
+* [Conda cheat sheet](https://conda.io/projects/conda/en/latest/user-guide/install/download.html#cryptographic-hash-verification)
