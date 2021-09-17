@@ -82,6 +82,36 @@ eval $(telescope test) # run test
 
 ```
 
+### Advanced: Helpful Conda Commands
+
+```bash
+# export your current environment as a yml file to share with someone else
+conda env export –-name ENVNAME > envname.yml
+# activate a pre-existing conda environment
+conda activate ENVNAME
+# deactivate current environment
+conda deactivate
+# List all packages/versions in a current environment
+conda list
+# List all packages/versions in a specific environment
+conda list –-name ENVNAME
+# Delete environment
+conda remove –-name ENVNAME -–all
+# Make an exact copy of a pre-existing environment
+conda create -–clone ENVNAME –-name NEWENV
+# Install specific version of a package
+conda install PKGNAME==3.1.4 
+# Remove unused cached files including unused packages 
+conda clean --all 
+# Remove a package from an environment 
+conda uninstall PKGNAME --name ENVNAME 
+# Update all packages within an environment 
+conda update --all --name ENVNAME 
+
+```
+
 ### Helpful Resources
 * [Instructions for installing Miniconda](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 * [Conda cheat sheet](https://conda.io/projects/conda/en/latest/user-guide/install/download.html#cryptographic-hash-verification)
+
+
