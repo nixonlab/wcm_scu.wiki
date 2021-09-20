@@ -49,7 +49,7 @@ conda config --add channels conda-forge
 #### Check version and list out available environments
 
 ```bash
-conda –version
+conda –-version
 conda env list 
 # The environment with the star (*) is the environment that is currently active
 ```
