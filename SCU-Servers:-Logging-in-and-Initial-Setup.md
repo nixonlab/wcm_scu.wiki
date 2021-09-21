@@ -3,7 +3,7 @@
 The following tasks must be completed to gain access to computational resources:
 * A request must be filed with scu@med.cornell.edu.
 * You must have access to a device tagged my ITS.
-* You must have access to the WCMC WiFi (The WCMCGuest WiFi network will not work).
+* You must have access to the WCMC WiFi (The WCMCGuest WiFi network or eduroam will not work).
 
 Once access to the computational resources have been granted, you will receive an email to set up your password. The email will also contain your username (most likely to be the same as your CWID).
 * Please visit https://scu.med.cornell.edu/sspr. Enter your username.
