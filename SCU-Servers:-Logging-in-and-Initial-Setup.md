@@ -56,7 +56,7 @@ ControlPersist 60
 IdentityFile ~/.ssh/your_private_key # by default ~/.ssh/id_rsa will be tried though use this if you named it something else
 ```
 
-## Accessing the gateway servers
+## Accessing the gateway servers and looking at the file system
 
 The gateway servers that we can access are: 
 * pascal.med.cornell.edu
@@ -84,12 +84,19 @@ cd /athena/nixonlab/scratch/[username]
 # if you are able to cd into this directory, then you're good to go! If not, email SCU so that they can set this up for you
 ```
 
-Take a look at `/athena/nixonlab/scratch/`. You'll notice that in addition to the user directories, there are two more directories: `projects` and `databases`.
+Take a look at `/athena/nixonlab/scratch/`. You'll notice that in addition to the user directories, there are two more directories: `projects` and `databases`. These is where some of the Nixon Lab's other projects/files are stored. These directories are accessible by all users.
 
-_[More to be added]_
+
+## Accessing the Panda cluster to run jobs
+
+The gateways (pascal, aphrodite, aristotle) are not as secure, and are not meant to be used for running jobs. According to the SCU documentation, these gateways can be used for "everyday interactive use such as editing files, writing programs, as a point of entry to other systems, etc", but NOT for any processor or I/O intensive work. If you can, avoid using the gateways for most things. Instead, these jobs are run on the Panda cluster. The submit host for the Panda cluster is curie.pbtech. We can submit jobs to Panda cluster from this server using "srun" or "sbatch." To access curie, simply ssh from inside one of the gateway servers, enter your password, and you're good to go!
+
+```
+ssh curie
+```
 
 ## Slurm
 
-Tasks should always be run via Slurm, and not on the login node.
+Tasks should always be run via Slurm.
 
 _[More to be added]_
